@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>動物最強ランキング投票</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#9333ea",
+              "background-light": "#f6f6f8",
+              "background-dark": "#0A192F",
+              "surface-dark": "#1E2A3A",
+              "text-light": "#E2E8F0",
+              "text-muted": "#94A3B8",
+              "accent": "#10B981"
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "Noto Sans JP", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-6xl flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-6 sm:px-10 py-4">
+<div class="flex items-center gap-4 text-text-light">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined !text-3xl">neurology</span>
+</div>
+<h2 class="text-text-light text-xl font-bold leading-tight tracking-[-0.015em]">動物最強ランキング</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-text-muted hover:text-text-light transition-colors text-sm font-medium leading-normal" href="#">ホーム</a>
+<a class="text-text-light text-sm font-medium leading-normal" href="#">ランキング結果</a>
+<a class="text-text-muted hover:text-text-light transition-colors text-sm font-medium leading-normal" href="#">このサイトについて</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">ログイン</span>
+</button>
+</div>
+<div class="md:hidden">
+<button class="text-text-light">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<div class="flex flex-wrap justify-between items-center gap-4 p-4 sm:p-6 lg:p-8">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-text-light text-4xl sm:text-5xl font-black leading-tight tracking-[-0.033em]">動物最強ランキング投票</p>
+<p class="text-text-muted text-lg font-normal leading-normal">最強の動物を決めるのは君だ！</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-4 items-center justify-between p-4 sm:p-6 lg:p-8">
+<div class="w-full md:max-w-md">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-muted flex bg-surface-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light focus:outline-0 focus:ring-2 focus:ring-primary border-none bg-surface-dark h-full placeholder:text-text-muted px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="動物を検索..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 overflow-x-auto self-start md:self-center">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark pl-4 pr-2 hover:bg-primary/30 transition-colors">
+<p class="text-text-light text-sm font-medium leading-normal">人気順</p>
+<div class="text-text-light">
+<span class="material-symbols-outlined">arrow_drop_down</span>
+</div>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-dark pl-4 pr-2 hover:bg-primary/30 transition-colors">
+<p class="text-text-light text-sm font-medium leading-normal">五十音順</p>
+<div class="text-text-light">
+<span class="material-symbols-outlined">arrow_drop_down</span>
+</div>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-4 sm:p-6 lg:p-8">
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Lion with a majestic mane" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzfsISrZWE9SdsV5d9qiLPwnuhZL_KcPB4SMdPQl8kFetvZG-VnERyRHDqYhFc6wZq1ekv79-V74dNkrKVwVmBKxAEcJA5SaR_JwmDKH9bfaJ1ijgcxHXyMwZxhCyF4rkjCRLo-34jrqJw_Q8nolS4cymBCscRo9a7_4L8jtyO9LzlOb3nfUeR8jSCvD_4eycdmgsJhDyuuQxn66zX94IYaobgtha-Ay1GgZnvZRoko3winSZYtA2DlBYD5wDWemlqnYpcQwvFPzg");'></div>
+<div class="absolute top-2 right-2 bg-primary/80 backdrop-blur-sm text-white text-xs font-bold px-2 py-1 rounded-full">1位</div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">ライオン</p>
+<p class="text-text-muted text-sm font-normal leading-normal">百獣の王</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Tiger walking through water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBuiERp3Sg036JWlI6ntVV60acOrskTvaQyO7aTR84hHRIw9Y6XchzU7gD6oqoXTRyPEu7JRZjQQhRTfYwi3hmnaQfukH1DMtUnV50f6uckt7sIhmTA57_f6LGpIbQETZSijd2hHI3Ja21zEZzElEWbyHmCc1tSEJa3KbAfahKpdd-mr5ydHSNcM7cHezumPLvFIwQj-vh-FFhcdcYIBADZ1LVIOspdDubHGn3fW--7D6rko_iPKgzpoJVt1Mxy4fe_R62Eiv9d0i4");'></div>
+<div class="absolute top-2 right-2 bg-primary/80 backdrop-blur-sm text-white text-xs font-bold px-2 py-1 rounded-full">2位</div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">トラ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">孤高のハンター</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Polar bear on an ice floe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAhmO91DMpjnGbe2dtvA0wpACbSD97M6zysY5X3RV57Cvu964jN2cKFNg3WknA4OybU4Tx0kAabpv-C-KicK4dSN1sN7hP4oaG7OamWWhESBEdYsGldHMzBwIBd8lkmJA_ayz4xfSLfrN13bRTBPTSJaHpkwIuF_Tz300sMUA-OWe9OFlhI4zLwJQru8E0i_iUrhCyoR5ROL0h_tfHHts4tg4Lo0SEqbizE2w0AVHdX0n323ew2oLgfTPDayiYbV_7qC39NcjZPjI");'></div>
+<div class="absolute top-2 right-2 bg-primary/80 backdrop-blur-sm text-white text-xs font-bold px-2 py-1 rounded-full">3位</div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">ホッキョクグマ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">氷上の支配者</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="African elephant in the savanna" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCti-RVvLPaIz7udnMu_yB26EXFGbvzGnjHQzKjX4ukcliM2YmnyvupIe_cSa_Xlg1KZrXboLqoti_7Oeh1CVgjrDBQ27YPQL70Zs8WGSs8wQ1YLwtJUQQFIPMDzclacLjN4ez5D4lQuSPRrbAtGFxe-aSlDPZ_S8wbIWL1PBDx-SC0GINZ9kfOvb7uadgQj8D4EHKTjy4GtAxMD0sYLg5XMVNMli97jewo5zLc9YEkJtuZdHs0V93471Msg0ex2c3WALKGfw_JMA4");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">アフリカゾウ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">陸の巨人</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Hippo with its mouth wide open in water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFO4o337DJOb_pbbB2DAr-ss-0q_kS717ekf-R3y_SDqkBKpFthZwtNa8Rqe_5KMpMoF3pbh7h3oYqyFWZP1oykNuUi15dKzuJU5qNHT0_8NFb4WhAsfSp69Z2BI7dieHYXKhym4zctsY-xNGk4a_BEJ8EKRIibSVnFNepjekcIQfJvGFGoeLux0z_iCQ9hz-aEa53jeyEnyZlSUwpSWgmI-m-XYhCySqtJMVsPA0IHuhRqwf1odNMx1h0-CD1q7R4l_sSw8emMPc");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">カバ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">川の暴君</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Gorilla looking thoughtfully" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPqOb_br3j7Q57LIC9nBZyS-y94B5wfxvRA2-GpXr8iN_1a0imvN_sm7bvul_IN6Aj8iSnhluY96_RSJfpUdC0HEV55icWJk6bBvx8S4PyZVe6MryuD4rOlMdYeBqSRNfQ8tFV4di7QlWNANmgzaMr_nMKvw3eZhhoov-MoH8u5j6qAOYFyfOWDwhybzd5-ZJHFGfjV28DesAqyPF91E44D2hbyBnMqpJU42AjD5hYr17rgksdQbUSkjg-QWI5bSFShLFpb0m9N7w");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">ゴリラ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">森の賢者</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Orca jumping out of the water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvP6wh5AWwuxEn-xcRtNjLGfCFxOFFA-rjkwMklOh3BsU1_R4Yt4WaybJGU7s9GVbyZYk2RfqNnMAP8qGfq5Lwd3coQnMrTu25-XePNJ1KbJepQ0CqrI0p5cAbEizReAnO1Ua3ecaOoYygChXzwO4w85DS8R7PhcSeE67Ex4QH9uaCWvw5CRFPQeh2qFNPbJaW2hGhxetUjcG2cHRoRwbRuDsWaigDwl1Chq7XDfWrhv0pOY_-yypAuB0aGOqsMplHLQvBy-tbTww");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">シャチ</p>
+<p class="text-text-muted text-sm font-normal leading-normal">海の王者</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl bg-surface-dark p-4 group">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover rounded-lg" data-alt="Grizzly bear in a forest" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0QqzE9zjyiA9RmWhxwYc-wGrCI9HY5eqDBLp6gSBhKladJ0ajd8RQOKAE86oGEuYFhQr_1XLpKqGdjyELG85URBO9mmlnPt5GpJ6aKIqADzsFmZnZ2ekVriiht4PiBvXdK04gmAdO0PB8ucoEvqxWowCfut1coExZbLiSdVPJlXlVp9tEcRdMsMe98e5veMuy3p430XZ8HJLDNmsMYsXxjWZguFHBhGsFKuIoWgKh3FreZ4CIivlX6Qzf91_Xr3m3kmzIc_3wzNA");'></div>
+</div>
+<div class="flex flex-col gap-3">
+<p class="text-text-light text-xl font-bold leading-normal">グリズリー</p>
+<p class="text-text-muted text-sm font-normal leading-normal">荒野の巨獣</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-accent !text-xl">star</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+<span class="material-symbols-outlined text-text-muted !text-xl">star_border</span>
+</div>
+<button class="w-full mt-2 flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-violet-500 transition-colors text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">投票する</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto border-t border-solid border-white/10 px-6 sm:px-10 py-6">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-text-muted text-sm">© 2024 動物最強ランキング. All rights reserved.</p>
+<div class="flex items-center gap-6">
+<a class="text-text-muted hover:text-text-light transition-colors text-sm font-medium" href="#">サイト運営情報</a>
+<a class="text-text-muted hover:text-text-light transition-colors text-sm font-medium" href="#">プライバシーポリシー</a>
+<a class="text-text-muted hover:text-text-light transition-colors text-sm font-medium" href="#">お問い合わせ</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

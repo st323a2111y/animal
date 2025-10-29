@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>最強動物ランキング</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1414b8",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111121",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "Noto Sans JP", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-6xl flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">最強動物ランキング</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">ランキング</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">このサイトについて</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">選定方法</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">ランキングを見る</span>
+</button>
+</div>
+</header>
+<!-- HeroSection -->
+<div class="w-full @container py-16 sm:py-24">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[60vh] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4" data-alt="A dark, mysterious forest with silhouettes of various powerful animals faintly visible in the mist." style='background-image: linear-gradient(rgba(17, 17, 33, 0.8) 0%, rgba(17, 17, 33, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBs4gfFhekj0KMtNG3hSdrkXrYctitkypnptb9IRNDS9qlxw19tdLiDvqfDx0HMuejjgbQvV-eKngZraHJFkLc14sY9sRjwNRF5bCFcQJ9YDo4U6C_YTYBYRmhZvenCTZ1W3OPC-kMlQGz41hBZH1fIqKJ34ZBfCD7Uh52FJt1A4sN0tWZQDDyZdNalm-qVEiFFfzkRFyWa4pR0Jt1YkufNiMB6z0OHXe9CyiH5uJW4RE7DbPi6K0OxxdzR-F77MEtCXf-ngomjB68");'>
+<div class="flex flex-col gap-4 text-center max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                    真の動物界の王者は誰か？
+                                </h1>
+<h2 class="text-white/80 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
+                                    究極の戦いが始まる。最強の栄冠を手にするのは誰だ。
+                                </h2>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">最強動物ランキングを見る</span>
+</button>
+</div>
+</div>
+</div>
+<!-- FeatureSection -->
+<div class="flex flex-col gap-10 px-4 py-16 @container">
+<div class="flex flex-col gap-4 text-center items-center">
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                            最強の定義とは？
+                        </h1>
+<p class="text-white/80 text-base font-normal leading-normal max-w-[720px]">
+                            当ランキングでは、単なる物理的な強さだけでなく、知性、生存能力、環境への適応力など、多角的な基準で「最強」を定義し、独自の評価を行っています。
+                        </p>
+</div>
+<div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4 p-0">
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl">fitness_center</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-white text-lg font-bold leading-tight">物理的な強さ</h2>
+<p class="text-white/60 text-sm font-normal leading-normal">咬合力、走行速度、筋力などの身体能力を評価します。</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl">psychology</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-white text-lg font-bold leading-tight">知性と戦略</h2>
+<p class="text-white/60 text-sm font-normal leading-normal">問題解決能力や狩りの戦術などの知的能力を評価します。</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-white/10 bg-white/5 p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-4xl">shield</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-white text-lg font-bold leading-tight">生存能力</h2>
+<p class="text-white/60 text-sm font-normal leading-normal">過酷な環境での適応力や繁殖力などの生命力を評価します。</p>
+</div>
+</div>
+</div>
+</div>
+<!-- SectionHeader -->
+<div class="text-center">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">注目の動物たち</h2>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4 p-4">
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-4 aspect-[3/4] group" data-alt="A powerful male lion with a full mane looking into the distance." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbkC4a16DYJ0PZeWCsSp5qCDIYoqnyPGmf27X-Rf13RGLjGtxkVe-l2Ut2Ln0nCbk0vdYOh3tFGVMOJQE-SkXsNdBS1WlFGWZ1Rdia0iBrKNMLIPE_hJLQUOo9wDOF-jOBCfJte9aQCBDGrF0l3ooFqzJivrA7S3yZPhaBW_i-IrS8EgB7NkIQ156sHskAVWQnah8meOPQAc6JWvgfnpkmp-VmRhuLUDxt_FlNIMaMIZOPeO9wO9WYie302bYh_7TFSKLFAVtUWgg");'>
+<p class="text-white text-lg font-bold leading-tight w-full line-clamp-3 transform group-hover:-translate-y-2 transition-transform duration-300">ライオン</p>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-4 aspect-[3/4] group" data-alt="An eagle soaring high in the sky with its wings spread wide." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKfo267PteUPqRZqMjpy-x5bQ0m8ud1TWIs32T0Gvx4QsI5a9JVEog690kINZQiC_2cIaDDqv9ihhPflT7rrcqO7ePhQNmtpFspUwamJUs6J1k8W3_WFjlM0oO9aL7IrkjrFA8YXZ-9QAG4TIwKBDT5mzjWbQjbpHbpuEliqmL0hozEAJkzMZsQKkEqIk4LAceXPwWR8o6cS7zmyAUGfdV_S3Q5HbsiHol21rjAseYrvLSjs-9vdH3rSDqzEdBze7AM5UemsupB4o");'>
+<p class="text-white text-lg font-bold leading-tight w-full line-clamp-3 transform group-hover:-translate-y-2 transition-transform duration-300">ワシ</p>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-4 aspect-[3/4] group" data-alt="A great white shark swimming in the deep blue ocean." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5FU049OBXHvy_rNch-MdaOx0EJtGvdYKxquC0xfpBf_dchgkXIdAMrz7z4dZTmD10jfJQ5ihO0F-HtKkqpoK1dB0azEwDRLonVlmJyOvZqT1CoxrPDeE96sCAGgd7S80q7rUwuvk47vJHAaQRYLUNU4dNFRNVMbqKQlhS9YNKgecjAO4wz4pp7YaECaNZ70JEwiDgrGl2nyr529uGTHSstHTVtHFPqqMb_kMxYb5blNcVcp12pzoWMuyQOe0-xxxhlbiIuPmemdQ");'>
+<p class="text-white text-lg font-bold leading-tight w-full line-clamp-3 transform group-hover:-translate-y-2 transition-transform duration-300">ホホジロザメ</p>
+</div>
+<div class="bg-cover bg-center flex flex-col gap-3 rounded-xl justify-end p-4 aspect-[3/4] group" data-alt="A siberian tiger walking through a snowy forest." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmH9fWKJDmDHWUsGQkvivaem50jv5ulKTz7OQu8cV3qu7PYAaBqF3yXP0DWkfFImStlY7Z6i1P6_f4btbxk3IkjH2E_CjZOJUMUT46YYHWsbxTKTky7-UkRdzpolluGNXlMId8NOmsi4HUfDzSLFjKhRzTat9DfDo4MmJQpOjgrSXj3t-hwRrpyf2S-lwstU4QIwpplBAIZlZsuqf-vpOIvaGT-U3m-uB1OGTboIwnwSuRlowjiopJdi6mDLYJ1JHzROJ49iZPuLU");'>
+<p class="text-white text-lg font-bold leading-tight w-full line-clamp-3 transform group-hover:-translate-y-2 transition-transform duration-300">シベリアトラ</p>
+</div>
+</div>
+<!-- Footer -->
+<footer class="mt-20 border-t border-white/10 px-4 sm:px-10 py-8">
+<div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4 text-white">
+<div class="size-5 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535_footer)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_535_footer"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-white text-base font-bold leading-tight">最強動物ランキング</h2>
+</div>
+<nav class="flex flex-wrap justify-center gap-x-6 gap-y-2">
+<a class="text-white/60 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">ランキング</a>
+<a class="text-white/60 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">このサイトについて</a>
+<a class="text-white/60 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">選定方法</a>
+<a class="text-white/60 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">プライバシーポリシー</a>
+</nav>
+<p class="text-white/40 text-xs">© 2024 最強動物ランキング. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>

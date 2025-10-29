@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>動物最強ランキング</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1414b8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111118",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "Noto Sans JP", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 dark:border-b-[#292938] px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary dark:text-white">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_535">
+<rect fill="white" height="48" width="48"></rect>
+</clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">動物最強ランキング</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">ホーム</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">ランキングについて</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">お問い合わせ</a>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-80 transition-all">
+<span class="truncate">シェア</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<h1 class="text-white tracking-tight text-4xl sm:text-5xl font-bold leading-tight px-4 text-center pb-3 pt-12 sm:pt-20">最強の動物は誰だ？</h1>
+<p class="text-white/80 text-base font-normal leading-normal pb-10 sm:pb-16 pt-1 px-4 text-center">各カテゴリの頂点に立つ生物を発見しよう。クリックしてランキングを見る。</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="A misty, dense jungle representing land animals" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnyQx6pJ0Xj1gHqnH0uOtkmPhXHO1-2QOGyw3_BrTIm-zT0gUO9BxLt5D4uujr3ZytQylUEQ1_AyRPTOQsDbBljvtkT_CB3lPrIKB7q7cB_SC2yl7Zx1ZFANkEZOL3GTgVQe1L01VZ4k9yi_CjDTHqbWHS4LBqx4-Mj8g9l9WwFTnZ_1n2pFGSGviwOqpoKLpT5W0MjtYbOYN4b5kkBkNHHz4oW-wi9c4bdqPjRmRoYXJaGRQ-Ae5jbsT6JQ8cg1B5aFL83vJzKds");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">陸の覇者</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="Dark, deep ocean water with light rays piercing through, representing sea creatures" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGHBgrr7nVVUcePnJpgFkr_g0Aa51RZ1POVA1jKR_k0OineuUkV3vJZw1FUUPwo6D-9cHNfTW2d-vCPFkR4cCbp4eHub6kjdKItdBXnx67gHdfr8yDS82debxdaXRPJKuhreXm3SPhda4eI5G1lMv5PjB9GweUg1wbN_4jq5qhF8FiUyUvA-2qLD6gRqQtNq_QOSRwWcS6w5yzCY_ArS7ElNYMtvEnNmlWy746lx4lkzff_FdwJpu1bs6yXPLWnA8YhbRZw2-BC0Q");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">深海の支配者</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="Dramatic, cloudy sky at dusk, representing flying animals" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-QqfjMUPG9Ak5A0nYznmSHhp5LSoru6Op5U6lo-fnY3nHSDte5XY9vMp0xz7bXqEPOD1Sd0AckLRwH2WkMQyjwp6F6ZBhevmk3wc-n6z1IUjhlaxlZUFYyEXMH7g8BVZ6jIg4gGNjDUrhOaXtzITTD19xRbeH3YagLsX2o6lXolXXpebfQbo_rSRJ8HfZjS_PD-hh0KxYPpu3DKehA54rOu0T5zXHJbLt1YBIJmyRMH49vxF6fufW_nAFftitCGAd2sFXji-48Jg");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">天空の王者</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="A rocky, primeval landscape suggesting prehistoric times" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4BrY41BYWya-CRf7MG-0k3ATvzNLCt516IVoQlKtzC2cXeoV3gtxPKmh0mseQ3C4AhZhYGAimDCns77MnZDeZBSXOl3nZTaD8rq7bNXW5BqM09VL7q5iFKjjItsILvyQ3KpH8ZuIl1cq1PyWaxLdKCqsiiF2UR26ac_94A7ROkIE3PofPS1hIZMLlBNgCIQJ1G4TGpXcAugAG3VhvU8tt91g4yRhbPkGTdnM6MqPb4bHJ0d_vNTR9q9dEZ5j36p5lXz4P_z5wbcY");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">太古の巨獣</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="A close up of a reptile's eye, representing small but deadly creatures" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBP9LgrOQkm0Vw7gsyDYVGhMuyywWQo5Tgn9N3QYtsjxAQrv27VyupqYlaABsWvdopW-5oOjpMsgJJmLB95tm-pKCp2yn7ilBQV6Nk1eEyI50LdgEkCu8l_8UB6gy8H96b6Hi9FPmuP9OKPw0g5NakTSXIkz9qZyPX-syQcAVhwxwOr26QJSxsQV8fazq4tQyCjLtZRQ9iYU7nF8N1-z7SYLcBoInQ0PbnNfYRpt_cxApBMGPVaBybh9Rg3DtOffXy8WDgSOpY5XFU");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">最小の猛者</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+<a class="group relative flex flex-col justify-end rounded-xl overflow-hidden aspect-[3/4] transition-all duration-300 ease-in-out hover:scale-105" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-300 ease-in-out group-hover:scale-110" data-alt="A fantastical, otherworldly landscape, representing mythical creatures" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHxGfzpFekUgPOp7RwKJf-5MyWKmSG9js15XnXvJ5aiw1ZbcLZ84aEZ_0ZdTTwCm6iYFCU8HP3Z5aA99bf1Pgrzy4AKEZDrm69-BHgSh4UlR9gyvyR7fMflT1FUYbmdbPYBAXX9SGUapg8ABZGVQ50qUIZjeWj5qMqR0weWGnpw5nuL5IhYV9UrpYdmYtUmTbaq0lKXLt0WE-9KppUY-nIVBTQWvPDdtxVwCfaz2CIF0KIikShCxLH2LyHSVndopD8o-qU3oVweZk");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="relative p-6">
+<h3 class="text-white text-2xl font-bold leading-tight line-clamp-3">伝説の生物</h3>
+<p class="text-white/80 text-sm font-medium leading-normal mt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">ランキングを見る</p>
+</div>
+</a>
+</div>
+</main>
+<footer class="flex flex-col gap-6 px-5 py-10 text-center mt-16 border-t border-solid border-white/10 dark:border-t-[#292938]">
+<div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+<a class="text-[#9d9db8] text-sm font-normal leading-normal hover:text-white transition-colors" href="#">プライバシーポリシー</a>
+<a class="text-[#9d9db8] text-sm font-normal leading-normal hover:text-white transition-colors" href="#">利用規約</a>
+<a class="text-[#9d9db8] text-sm font-normal leading-normal hover:text-white transition-colors" href="#">お問い合わせ</a>
+</div>
+<p class="text-[#9d9db8] text-xs font-normal leading-normal">© 2024 動物最強ランキング. All rights reserved.</p>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
